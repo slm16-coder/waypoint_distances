@@ -28,9 +28,9 @@ for index in range(len(waypoint_distances)):
 
     print(f"\n--- Waypoint {index + 1} (Total distance: {target_distance}m) ---")
 
-    # 3. while loop: Move forward step by step until reaching the target (until distance becomes 0)
+   
     while current_distance > 0:
-        step = 50  # Move forward 50 meters on each loop iteration
+        step = 50  
 
         if current_distance >= step:
             current_distance = current_distance - step
